@@ -1,0 +1,95 @@
+{
+ "bonus-calculadora.webp": {
+  "origem": "06f3382d89",
+  "grande": "bonus-calculadora.avif",
+  "celular": "bonus-calculadora-cel.avif"
+ },
+ "bonus-divulgacao.webp": {
+  "origem": "a1c82cc0bc",
+  "grande": "bonus-divulgacao.avif",
+  "celular": "bonus-divulgacao-cel.avif"
+ },
+ "bonus-embalagens.webp": {
+  "origem": "14838d6042",
+  "grande": "bonus-embalagens.avif",
+  "celular": "bonus-embalagens-cel.avif"
+ },
+ "bonus-fornecedores.webp": {
+  "origem": "cf9ca574fe",
+  "grande": "bonus-fornecedores.avif",
+  "celular": "bonus-fornecedores-cel.avif"
+ },
+ "bonus-rotulos.webp": {
+  "origem": "ef25b2d94f",
+  "grande": "bonus-rotulos.avif",
+  "celular": "bonus-rotulos-cel.avif"
+ },
+ "cat-aromatizadores.webp": {
+  "origem": "7e5aff7dc5",
+  "grande": "cat-aromatizadores.avif",
+  "celular": "cat-aromatizadores-cel.avif"
+ },
+ "cat-body-splash.webp": {
+  "origem": "4dc8f6c6e7",
+  "grande": "cat-body-splash.avif",
+  "celular": "cat-body-splash-cel.avif"
+ },
+ "cat-doces.webp": {
+  "origem": "290b7b0cf5",
+  "grande": "cat-doces.avif",
+  "celular": "cat-doces-cel.avif"
+ },
+ "cat-femininos.webp": {
+  "origem": "bb5c7c686b",
+  "grande": "cat-femininos.avif",
+  "celular": "cat-femininos-cel.avif"
+ },
+ "cat-masculinos.webp": {
+  "origem": "4d4c31a43b",
+  "grande": "cat-masculinos.avif",
+  "celular": "cat-masculinos-cel.avif"
+ },
+ "cat-unissex.webp": {
+  "origem": "1eb0f3f65f",
+  "grande": "cat-unissex.avif",
+  "celular": "cat-unissex-cel.avif"
+ },
+ "folha-formula.webp": {
+  "origem": "a6128635f2",
+  "grande": "folha-formula.avif"
+ },
+ "mockup-completo.webp": {
+  "origem": "ca4524f6cf",
+  "grande": "mockup-completo.avif",
+  "celular": "mockup-completo-cel.avif"
+ },
+ "mockup-essencial.webp": {
+  "origem": "b8f6eb0884",
+  "grande": "mockup-essencial.avif",
+  "celular": "mockup-essencial-cel.avif"
+ },
+ "mockup-principal.webp": {
+  "origem": "7359a277bb",
+  "celular": "mockup-principal-cel.avif"
+ },
+ "preparo.webp": {
+  "origem": "1dca95b7bc",
+  "grande": "preparo.avif"
+ },
+ "publico-empreender.webp": {
+  "origem": "1fdd238f5e",
+  "grande": "publico-empreender.avif"
+ },
+ "publico-produz.webp": {
+  "origem": "b5571041a2",
+  "grande": "publico-produz.avif"
+ },
+ "publico-renda.webp": {
+  "origem": "af62868074",
+  "grande": "publico-renda.avif"
+ },
+ "publico-zero.webp": {
+  "origem": "f74e319e5f",
+  "grande": "publico-zero.avif"
+ }
+}

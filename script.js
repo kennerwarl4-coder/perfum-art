@@ -59,7 +59,15 @@
     !function (f, b, e, v, n, t, s) {
       if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
       if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
-      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s)
+      // Os eventos entram na fila na hora. O arquivo da Meta (pesado) espera a imagem do topo, no máximo 1 segundo.
+      var foi = false, topo = b.querySelector(".mockup");
+      function carregar() {
+        if (foi) return; foi = true;
+        t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+      }
+      if (!topo || topo.complete) carregar();
+      else { topo.addEventListener("load", carregar); topo.addEventListener("error", carregar); setTimeout(carregar, 1000); }
+      f.addEventListener("pointerdown", carregar, { once: true, passive: true })
     }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
     window.fbq("init", String(C.pixelId));
     window.fbq("track", "PageView");
@@ -78,6 +86,15 @@
       return; // o botão continua apontando para #oferta
     }
     botao.href = href;
+    // Deixa a conexão com o checkout pronta quando a oferta se aproxima
+    if (window.IntersectionObserver) {
+      var olho = new IntersectionObserver(function (vistos) {
+        if (!vistos.some(function (v) { return v.isIntersecting; })) return;
+        olho.disconnect();
+        var l = document.createElement("link"); l.rel = "preconnect"; l.href = new URL(href).origin; document.head.appendChild(l);
+      }, { rootMargin: "300px" });
+      olho.observe(botao);
+    }
     botao.addEventListener("click", function () {
       if (window.fbq) window.fbq("trackCustom", "CliqueCheckout", { plano: plano, value: valor, currency: "BRL" });
     });

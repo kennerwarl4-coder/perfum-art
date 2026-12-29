@@ -40,6 +40,12 @@ Os botões de compra já repassam ao checkout tudo o que vier no link do anúnci
 
 Para usar o seu domínio: abra o projeto na Vercel, vá em Settings, depois Domains.
 
+## Velocidade
+
+A cada publicação a Vercel roda o `montar.mjs` sozinha e coloca no ar uma versão mais rápida da página. Você não precisa fazer nada: continue editando o `config.js` e os outros arquivos normalmente. Não mexa em `montar.mjs`, `vercel.json` nem na pasta `assets/leves/`.
+
+Se trocar uma imagem da pasta `assets/`, a nova aparece normalmente, só que sem a versão leve. Peça para gerar a versão leve de novo.
+
 ## Depois de publicar
 
 - Abra o site no celular com `?utm_source=teste` no fim do endereço, toque nos dois botões de compra e veja se cada um abre o checkout certo.
